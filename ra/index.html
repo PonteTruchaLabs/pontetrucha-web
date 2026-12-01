@@ -25,7 +25,7 @@
     .item{overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:16px;transition:transform .2s,border-color .2s}
     .item:hover{transform:translateY(-4px);border-color:#697176}
     .thumb{height:225px;display:flex;align-items:center;justify-content:center;padding:16px;background:radial-gradient(ellipse at 50% 55%,#454b4e 0%,#272c2f 58%,#1a1e20 100%)}
-    .thumb img{width:100%;height:100%;object-fit:contain}
+    .thumb img,.thumb model-viewer{width:100%;height:100%;object-fit:contain}
     .item-body{padding:20px}.category{color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
     .item h3{margin:7px 0;font-size:21px}.item p{margin:0 0 18px;color:var(--muted);font-size:13px;line-height:1.6}
     .open{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:999px;background:var(--accent);color:#171717;text-decoration:none;font-size:13px;font-weight:800}
@@ -64,9 +64,22 @@
     <section aria-labelledby="experiencias">
       <div class="section-head">
         <div><div class="eyebrow">Biblioteca de experiencias</div><h2 id="experiencias">Explora los modelos disponibles</h2></div>
-        <p>Actualmente: 1 experiencia</p>
+        <p>Actualmente: 2 experiencias</p>
       </div>
       <div class="grid">
+        <article class="item">
+          <a href="/ra/piston-hidraulico/" aria-label="Abrir experiencia de pistón hidráulico">
+            <div class="thumb">
+              <model-viewer src="/ra/assets/hydraulic-piston.glb" alt="Modelo tridimensional de un pistón hidráulico" camera-controls auto-rotate rotation-per-second="16deg" interaction-prompt="none" shadow-intensity="0.8" exposure="1" style="width:100%;height:100%;background:transparent"></model-viewer>
+            </div>
+          </a>
+          <div class="item-body">
+            <div class="category">Sistemas hidráulicos</div>
+            <h3>Pistón hidráulico</h3>
+            <p>Explora un modelo tridimensional de un pistón hidráulico y obsérvalo desde distintos ángulos o en tu propio espacio.</p>
+            <a class="open" href="/ra/piston-hidraulico/">Explorar experiencia →</a>
+          </div>
+        </article>
         <article class="item">
           <a href="/ra/hd785-7/" aria-label="Abrir experiencia Komatsu HD785-7">
             <div class="thumb">
